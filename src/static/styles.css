@@ -86,8 +86,8 @@ section h3 {
 
 .participants-list {
   margin: 8px 0 0;
-  padding: 8px 12px 8px 28px;
-  list-style: disc;
+  padding: 6px 10px;
+  list-style: none;
   background-color: #f2f3fb;
   border-radius: 6px;
 }
@@ -99,11 +99,58 @@ section h3 {
   font-size: 0.9rem;
 }
 
+.participants-list li.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0 4px 8px;
+}
+
+.delete-participant-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  color: #b42318;
+  background: transparent;
+  border: 0;
+  border-radius: 5px;
+}
+
+.delete-participant-button:hover:not(:disabled) {
+  color: #fff;
+  background-color: #b42318;
+}
+
+.delete-participant-button:focus-visible {
+  outline: 2px solid #1a237e;
+  outline-offset: 2px;
+}
+
+.delete-participant-button:disabled {
+  cursor: wait;
+  opacity: 0.5;
+}
+
+.delete-participant-button svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
 .participants-list li.no-participants {
   color: #777;
   font-style: italic;
   list-style: none;
-  margin-left: -12px;
+  padding: 4px 8px;
 }
 
 .form-group {
